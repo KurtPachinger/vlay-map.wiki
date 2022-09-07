@@ -5,7 +5,7 @@ CSG((CSG))
  r3f-->CSG<-->v
 
  vlay --uid:reset--> 
- gcut <--> morph --> segs --pos,neg--> v
+ gcut <--> morph --> segs --geo,pos,neg--> v
  gcut-->matgen
 
 ```
