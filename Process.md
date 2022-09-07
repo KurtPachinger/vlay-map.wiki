@@ -2,10 +2,10 @@
 flowchart LR;
 CSG((CSG))
  r3f-->init-->gui
- r3f-->CSG<-->v
+ r3f-->CSG<--geo, neg-->v
 
  vlay --uid:reset--> 
- gcut <--> morph --> segs --geo,pos,neg--> v
+ gcut <--> morph --> segs --> v
  gcut-->matgen
 
 ```
