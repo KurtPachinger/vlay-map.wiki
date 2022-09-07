@@ -22,8 +22,7 @@ Resources
 * BVH boolean operand	https://github.com/gkjohnson/three-bvh-csg
 * mesh modifiers	https://github.com/drawcall/threejs-mesh-modifiers
 * MeshSurfaceSampler	https://threejs.org/docs/#examples/en/math/MeshSurfaceSampler
-
-
+* Sculpt		https://gkjohnson.github.io/three-mesh-bvh/example/bundle/sculpt.html
 
 Terms
 ===
