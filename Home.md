@@ -1,27 +1,18 @@
 Overview
 ===
-1. generate / use seed
-2. generate RGBA basemap (rough normal)
-   - RB: land/water (quadtree, game of life )
-   - A: topo depth (centroid & contour fit line)
-   - G: foliage coverage, detail pass
-3. generate depth +/- detail pass
-   - land: erode top, dilate bottom
-   - +1: POI / focal / hotspot... rares... attractor
-   - -1: geology, cave, hill, gorge/valley, boulder
-      - boundary invert subtract pass ?
-      - topo-progressive chrono trails
-
-proc-gen
-===
-1. LOD
-2. detail passes
-   - mesh
-3. depth passes
-   - mesh
-   - texture
-     - cubemap... planar axis x/y/z... random tubes...
-     - noise(force, child, type): directions from source, resistance/gain thresh
+1. homography: pass map(s)
+   - noise / use seed
+   - boxmap
+      - RB: land/water (quadtree, game of life)
+      - A: topo depth (centroid & contour fit line)
+      - G: foliage coverage, detail pass
+2. graph cut: procedural voxels
+   - topography: displace, erode top, dilate bottom
+   - systems: accumulate, fit samples to threshold
+      - defect, poi
+      - connected, hull
+   - classify: pos/neg
+3. tertiary: texture, surfaces, LOD
 
 Resources
 ===
