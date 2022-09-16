@@ -14,6 +14,20 @@ Overview
    - classify: pos/neg
 3. tertiary: texture, surfaces, LOD
 
+Process
+===
+```mermaid
+flowchart LR;
+CSG((CSG))
+ r3f-->init-->gui
+ r3f-->CSG<--geo, neg-->v
+
+ vlay --uid:reset--> 
+ gcut <--> morph --> segs --> v
+ gcut-->matgen
+
+```
+
 Resources
 ===
 * RLTBBF		https://learnopengl.com/Advanced-OpenGL/Cubemaps
