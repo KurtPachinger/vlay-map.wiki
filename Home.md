@@ -30,6 +30,10 @@ CSG((CSG))
 
 Resources
 ===
+
+* Paper1 	 https://www.jcgt.org/published/0007/02/01/paper.pdf
+
+* Paper2	 https://core.ac.uk/download/pdf/228552506.pdf
 * RLTBBF		https://learnopengl.com/Advanced-OpenGL/Cubemaps
 * OpenGL cubemap	https://arm-software.github.io/opengl-es-sdk-for-android/tessellation.html
 * raycast / spatial	https://github.com/gkjohnson/three-mesh-bvh
