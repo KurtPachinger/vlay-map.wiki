@@ -35,11 +35,11 @@ vlay((vlay))
 ## Methods
 ### `gcut` (opt)
 Raycast geometry's cubemap to accumulate `morph` defects, then output `segs`.
-* `init` -- initialized Group will be `reset`, then replace materials and geometries
-* `i` -- iterations of recursion
-* `s` -- seed to `seedmap` for `matgen`
-* `uid` -- identifier for Group and seed
-* `img` -- image array from `remap` for `matgen`
+* `opt.init` -- initialized Group will be `reset`, then replace materials and geometries
+* `opt.i` -- iterations of recursion
+* `opt.s` -- seed to `seedmap` for `matgen`
+* `opt.uid` -- identifier for Group and seed
+* `opt.img` -- image array from `remap` for `matgen`
 
 ### `init` (state)
 Initialized with r3f reference and formats ux such as `gui` and `minimap`.
@@ -65,13 +65,12 @@ Classify features and set attributes of Geometry (or Points):
 > * `seg.emit` -- med defects create Points, which augment surfaces
 
 ### `util`
-* `gen` (id, uei): Number
-* `gui`
-* `minimap`
-* `num` (num, opt): Number
-* `refit` (img, crop): Canvas
-* `remap` (files)
-* `reset` (sel)
+* `gui` -- dat.GUI options
+* `minimap` -- clickable cubemap layout
+* `num` (num, opt): Number -- format number with prefix, padding, decimals, string
+* `refit` (img, crop): Canvas -- image resize and rotate
+* `remap` (files) -- process image(s) for cubemap
+* `reset` (sel) -- remove element from scene, DOM, and memory
 
 
 ## Resources
