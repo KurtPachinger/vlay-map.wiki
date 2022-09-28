@@ -50,7 +50,7 @@ Raycast cubemap PYR from geometry center and face normal. Set vertex color and a
 
 > scope: `blurs` > `positions` > `sample` > `scale` > `moment`
 
-* `opt.accum[cornerIndex]` -- average scale and position are used to update geometry
+* `opt.accum[cornerIndex]` -- average RGBa scale and position are used to update geometry
 * `opt.contour[faceIndex]` -- defects labelled by RGBa scale (mid/pos/neg) are used by `segs`
 ### `segs` (opt)
 Classify features and set attributes of Geometry (or Points): 
