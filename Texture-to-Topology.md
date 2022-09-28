@@ -32,7 +32,7 @@ vlay((vlay))
 ### `mat`
 * `MAX` -- maximum texture dimension
 * `box` -- BoxGeometry for cubemap
-* `emit` -- PointsMaterial for `med` surfaces
+* `emit` -- PointsMaterial for median
 * `img` -- Material for cubemap face
 * `map` -- Material for cubemap
 * `neg` -- Material for negative geometry
@@ -42,7 +42,7 @@ vlay((vlay))
 * `LOD` -- relative unit, from display or geometry
 * `R` -- relative unit, from radius
 * `csg` -- updated by r3f in useFrame
-* `emit` -- Points from `med`
+* `emit` -- Points for median
 * `opt` -- used by `gcut` and `gui`
 * `out` -- Group of `csg` and `gcut` result
 * `state` -- react-three-fiber
