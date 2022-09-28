@@ -24,7 +24,7 @@ External Links
   * [gkjohnson: three-bvh-csg](https://github.com/gkjohnson/three-bvh-csg)
   * [drawcall: three-mesh-modifiers](https://github.com/drawcall/threejs-mesh-modifiers)
 
-Terms
+Terminology
 ===
-quadtree, contain, volume, relax, final, average, smoothing,
-join, remesh, nurb, metaball, blob, particle
+texel, depth, voxel, point cloud, metaball, NURB, blob, 
+volume, quadtree, topology, segmentation, classifier
