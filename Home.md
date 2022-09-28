@@ -60,7 +60,7 @@ Classify features and set attributes of Geometry (or Points):
 > * `c.label` -- defects (med/pos/neg) adjusted by count drift from local to overall
 > * `c.scale` -- sum of cluster's normalized average scale and bias from median
 > * `system` -- defect cluster's overall scale and spread determine connectedness
-> * `hull` -- system's secondary union from local proximity
+> * `hull` -- system's secondary union, from local proximity
 > * `seg.buff` -- pos/neg defects create Mesh, which CSG references
 > * `seg.emit` -- med defects create Points, which augment surfaces
 
