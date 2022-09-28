@@ -1,4 +1,4 @@
-# Flow
+## Flow
 ```mermaid
 flowchart LR;
 r3f((r3f))
@@ -12,7 +12,7 @@ vlay((vlay))
  gcut --> matgen --> mat
 
 ```
-# Methods
+## Methods
 ### `gcut`
 ### `init`
 ### `mat`
