@@ -63,6 +63,8 @@ Initialized reference to r3f formats ux such as `gui` and `minimap`.
 Generates Material from `seedmap` or `remap`.
 ### `morph` (opt): Geometry
 Raycast cubemap PYR from geometry center and face normal. Set input vertex color and accumulate transforms.
+* `opt.contour[faceIndex]` -- defects labelled by RGBa scale (mid/pos/neg) are used by `segs`
+* `opt.accum[vertexIndex]` -- average scale and position are used to update input geometry
 ### `segs` (opt)
 ### `util`
 * `gen` (id, uei): Number
