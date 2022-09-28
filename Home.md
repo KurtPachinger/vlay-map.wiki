@@ -27,7 +27,7 @@ vlay((vlay))
 * `R` -- relative unit
 * `csg` -- updated by r3f in useFrame
 * `emit` -- Points for median
-* `opt` -- used by `gcut` and `gui`
+* `opt` -- used by `gcut`, set by `gui`
 * `out` -- Group of `csg` and `gcut` result
 * `state` -- react-three-fiber
 * `uid` -- seed result
