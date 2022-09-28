@@ -83,7 +83,6 @@ Classify features and set attributes of Geometry (or Points):
 ### Tools
 * ThreeJS: raycast, BufferGeometryUtils, MergeVertices, ConvexGeometry, QuickHull, Tessellation, MeshSurfaceSampler 
 * [gkjohnson: three-bvh-csg](https://github.com/gkjohnson/three-bvh-csg)
-* [drawcall: three-mesh-modifiers](https://github.com/drawcall/threejs-mesh-modifiers)
 ### Terminology 
 * geometry: texel, depth, voxel, point cloud, metaball, NURB, blob, tomography, homography
 * texture: volume, quadtree, topology, segmentation, classifier
