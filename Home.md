@@ -24,7 +24,7 @@ vlay((vlay))
 * `xyz` -- Array to lookup cubemap transforms
 ### `v`
 * `LOD` -- relative unit, from display or geometry
-* `R` -- relative unit, from radius
+* `R` -- relative unit
 * `csg` -- updated by r3f in useFrame
 * `emit` -- Points for median
 * `opt` -- used by `gcut` and `gui`
