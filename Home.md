@@ -11,7 +11,7 @@ flowchart LR;
 
 ```
 
-External Links
+Resources
 ===
 * Research
   * [Cube-to-sphere projections](https://www.jcgt.org/published/0007/02/01/paper.pdf)
@@ -22,8 +22,6 @@ External Links
   * ThreeJS: raycast, BufferGeometryUtils, MergeVertices, ConvexGeometry, QuickHull, Tessellation, MeshSurfaceSampler 
   * [gkjohnson: three-bvh-csg](https://github.com/gkjohnson/three-bvh-csg)
   * [drawcall: three-mesh-modifiers](https://github.com/drawcall/threejs-mesh-modifiers)
-
-Terminology
-===
-texel, depth, voxel, point cloud, metaball, NURB, blob, 
-volume, quadtree, topology, segmentation, classifier
+* Terminology: 
+  * geometry: texel, depth, voxel, point cloud, metaball, NURB, blob
+  * texture: volume, quadtree, topology, segmentation, classifier
