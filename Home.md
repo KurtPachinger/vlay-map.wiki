@@ -30,7 +30,7 @@ vlay((vlay))
 * `opt` -- used by `gcut`, set by `gui`
 * `out` -- Group of `csg` and `gcut` result
 * `state` -- react-three-fiber
-* `uid` -- seed result
+* `uid` -- seed results
 
 ## Methods
 ### `gcut` (opt)
