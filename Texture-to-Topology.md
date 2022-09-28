@@ -58,9 +58,9 @@ Raycast geometry's cubemap to accumulate `morph` defects, then output `segs`.
 * `img` -- image array from `remap` for `matgen`
 
 ### `init` (state)
-Initialized reference to r3f formats ux such as `gui` and `minimap`.
+Initialized with r3f reference and formats ux such as `gui` and `minimap`.
 ### `matgen` (opt): Array
-Generates Material from `seedmap` or `remap`.
+Creates a Material from `opt.img` when provided by `remap`, or from `seedmap`.
 ### `morph` (opt): Geometry
 Raycast cubemap PYR from geometry center and face normal. Set input vertex color and accumulate transforms.
 * `opt.contour[faceIndex]` -- defects labelled by RGBa scale (mid/pos/neg) are used by `segs`
