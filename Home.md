@@ -1,17 +1,26 @@
 # Process Flow
 ```mermaid
 flowchart LR;
- r3f-->init-->gui
+r3f((r3f))
+vlay((vlay))
+
+ r3f-->init
  r3f-->CSG<--geometry-->v
 
- vlay --uid--> 
+ vlay -- uid --> 
  gcut <--> morph --> segs --> v
- gcut-->matgen
+ gcut --> matgen --> mat
+
 ```
 # Methods
-### gcut
-### morph
-### seg
+### `gcut`
+### `init`
+### `mat`
+### `matgen`
+### `morph`
+### `segs`
+### `util`
+### `v`
 
 
 # Resources
