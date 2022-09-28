@@ -2,11 +2,10 @@ Process Flow
 ===
 ```mermaid
 flowchart LR;
-CSG((CSG))
  r3f-->init-->gui
- r3f-->CSG<--geo, neg-->v
+ r3f-->CSG<--geometry-->v
 
- vlay --uid:reset--> 
+ vlay --uid--> 
  gcut <--> morph --> segs --> v
  gcut-->matgen
 
