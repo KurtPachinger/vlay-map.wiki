@@ -46,11 +46,11 @@ Initialized with r3f reference and formats ux such as `gui` and `minimap`.
 ### `matgen` (opt): Array
 Creates a Material from `opt.img` when provided by `remap`, or from `seedmap`.
 ### `morph` (opt): Geometry
-Raycast cubemap PYR from geometry center and face normal. Set input vertex color and accumulate transforms.
+Raycast cubemap PYR from geometry center and face normal. Set vertex color and accumulate transforms.
 
 > scope: `blurs` > `positions` > `sample` > `scale` > `moment`
 
-* `opt.accum[cornerIndex]` -- average scale and position are used to update input geometry
+* `opt.accum[cornerIndex]` -- average scale and position are used to update geometry
 * `opt.contour[faceIndex]` -- defects labelled by RGBa scale (mid/pos/neg) are used by `segs`
 ### `segs` (opt)
 Classify features and set attributes of Geometry (or Points): 
