@@ -81,7 +81,7 @@ Classify features and set attributes of Geometry (or Points):
 * [Displacement mapping tesselation](https://arm-software.github.io/opengl-es-sdk-for-android/tessellation.html)
 * [Geometry Nodes Volume Cube by LateAsUsual for Blender](https://twitter.com/lateasusual_/status/1537792086719795201)
 ### Tools
-* ThreeJS: raycast, BufferGeometryUtils, MergeVertices, ConvexGeometry, QuickHull, Tessellation, MeshSurfaceSampler 
+* ThreeJS: raycast, BufferGeometryUtils, MergeVertices, ConvexGeometry
 * [gkjohnson: three-bvh-csg](https://github.com/gkjohnson/three-bvh-csg)
 ### Terminology 
 * geometry: texel, depth, voxel, point cloud, metaball, NURB, blob, tomography, homography
