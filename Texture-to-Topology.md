@@ -1,6 +1,4 @@
-## texture to topology
-
-
+## Outline
 1. homography: pass map(s)
    - noise / use seed
    - boxmap
