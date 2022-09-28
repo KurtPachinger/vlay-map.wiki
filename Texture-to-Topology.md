@@ -50,16 +50,22 @@ vlay((vlay))
 
 ## Methods
 ### `gcut` (opt)
+Raycast geometry's cubemap to accumulate defects, then morph input and output segments. 
+* `init` -- initialized Group will `reset` and replace materials and geometries
+* `i` -- iterations of recursion
+* `s` -- seed for `matgen`
+* `uid` -- identifier for `matgen` (random or image)
+
 ### `init` (state)
-### `matgen` (opt)
-### `morph` (opt)
+### `matgen` (opt): Array
+### `morph` (opt): Geometry
 ### `segs` (opt)
 ### `util`
-* `gen` (id, uei)
+* `gen` (id, uei): Number
 * `gui`
 * `minimap`
-* `num` (num, opt)
-* `refit` (img, crop)
+* `num` (num, opt): Number
+* `refit` (img, crop): Canvas
 * `remap` (files)
 * `reset` (sel)
 
