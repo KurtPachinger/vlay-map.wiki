@@ -41,3 +41,15 @@ vlay((vlay))
 ### `v`
 
 
+# Research
+* [Cube-to-sphere projections](https://www.jcgt.org/published/0007/02/01/paper.pdf)
+* [Comparison of spherical cube map projections](https://core.ac.uk/download/pdf/228552506.pdf)
+* [Cubemaps](https://learnopengl.com/Advanced-OpenGL/Cubemaps)
+* [Displacement mapping tesselation](https://arm-software.github.io/opengl-es-sdk-for-android/tessellation.html)
+# Tools
+* ThreeJS: raycast, BufferGeometryUtils, MergeVertices, ConvexGeometry, QuickHull, Tessellation, MeshSurfaceSampler 
+* [gkjohnson: three-bvh-csg](https://github.com/gkjohnson/three-bvh-csg)
+* [drawcall: three-mesh-modifiers](https://github.com/drawcall/threejs-mesh-modifiers)
+# Terminology 
+* geometry: texel, depth, voxel, point cloud, metaball, NURB, blob
+* texture: volume, quadtree, topology, segmentation, classifier
