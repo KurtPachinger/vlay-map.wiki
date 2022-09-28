@@ -64,15 +64,15 @@ Generates Material from `seedmap` or `remap`.
 ### `morph` (opt): Geometry
 Raycast cubemap PYR from geometry center and face normal. Set input vertex color and accumulate transforms.
 * `opt.contour[faceIndex]` -- defects labelled by RGBa scale (mid/pos/neg) are used by `segs`
-* `opt.accum[vertexIndex]` -- average scale and position are used to update input geometry
+* `opt.accum[cornerIndex]` -- average scale and position are used to update input geometry
 ### `segs` (opt)
-Defects are re-labelled by local and overall scale. Scale and proximity affect secondary grouping of system and/or hull. Transforms are output to Mesh or Points. 
+Classify features and set attributes of Geometry (or Points): `contour` > `profile` > `topo` >  `align` > `wrap`
 * `c.label` -- defects (med/pos/neg) adjusted by count drift from local to overall
-* `c.scale` -- sum of cluster's RGBa average and bias from median
+* `c.scale` -- sum of cluster's normalized average scale and bias from median
 * `system` -- defect cluster's overall scale and spread determine connectedness
-* `hull` -- system's secondary group from local proximity
-* `seg.buff` -- pos/neg defects create Mesh
-* `seg.emit` -- med defects create Points
+* `hull` -- system's secondary union from local proximity
+* `seg.buff` -- pos/neg defects create Mesh, which CSG references
+* `seg.emit` -- med defects create Points, which augment surfaces
 
 ### `util`
 * `gen` (id, uei): Number
