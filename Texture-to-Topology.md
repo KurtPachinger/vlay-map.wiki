@@ -63,16 +63,22 @@ Initialized with r3f reference and formats ux such as `gui` and `minimap`.
 Creates a Material from `opt.img` when provided by `remap`, or from `seedmap`.
 ### `morph` (opt): Geometry
 Raycast cubemap PYR from geometry center and face normal. Set input vertex color and accumulate transforms.
-* `opt.contour[faceIndex]` -- defects labelled by RGBa scale (mid/pos/neg) are used by `segs`
+
+> scope: `blurs` > `positions` > `sample` > `scale` > `moment`
+
 * `opt.accum[cornerIndex]` -- average scale and position are used to update input geometry
+* `opt.contour[faceIndex]` -- defects labelled by RGBa scale (mid/pos/neg) are used by `segs`
 ### `segs` (opt)
-Classify features and set attributes of Geometry (or Points): `contour` > `profile` > `topo` >  `align` > `wrap`
-* `c.label` -- defects (med/pos/neg) adjusted by count drift from local to overall
-* `c.scale` -- sum of cluster's normalized average scale and bias from median
-* `system` -- defect cluster's overall scale and spread determine connectedness
-* `hull` -- system's secondary union from local proximity
-* `seg.buff` -- pos/neg defects create Mesh, which CSG references
-* `seg.emit` -- med defects create Points, which augment surfaces
+Classify features and set attributes of Geometry (or Points): 
+
+> scope:
+> `contour` > `profile` > `topo` >  `align` > `wrap`
+> * `c.label` -- defects (med/pos/neg) adjusted by count drift from local to overall
+> * `c.scale` -- sum of cluster's normalized average scale and bias from median
+> * `system` -- defect cluster's overall scale and spread determine connectedness
+> * `hull` -- system's secondary union from local proximity
+> * `seg.buff` -- pos/neg defects create Mesh, which CSG references
+> * `seg.emit` -- med defects create Points, which augment surfaces
 
 ### `util`
 * `gen` (id, uei): Number
