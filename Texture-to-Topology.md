@@ -28,15 +28,41 @@ vlay((vlay))
  gcut --> matgen --> mat
 
 ```
-## Methods
-### `gcut`
-### `init`
+## Properties
 ### `mat`
-### `matgen`
-### `morph`
-### `segs`
-### `util`
+* `MAX`
+* `box`
+* `emit`
+* `img`
+* `map`
+* `neg`
+* `pos`
+* `xyz`
 ### `v`
+* `LOD`
+* `R`
+* `csg`
+* `emit`
+* `opt`
+* `out`
+* `state`
+* `uid`
+
+## Methods
+### `gcut` (opt)
+### `init` (state)
+### `matgen` (opt)
+### `morph` (opt)
+### `segs` (opt)
+### `util`
+* `gen` (id, uei)
+* `gui`
+* `minimap`
+* `num` (num, opt)
+* `refit` (img, crop)
+* `remap` (files)
+* `reset` (sel)
+
 
 ## Resources
 ### Research
@@ -49,5 +75,5 @@ vlay((vlay))
 * [gkjohnson: three-bvh-csg](https://github.com/gkjohnson/three-bvh-csg)
 * [drawcall: three-mesh-modifiers](https://github.com/drawcall/threejs-mesh-modifiers)
 ### Terminology 
-* geometry: texel, depth, voxel, point cloud, metaball, NURB, blob
+* geometry: texel, depth, voxel, point cloud, metaball, NURB, blob, tomography, homography
 * texture: volume, quadtree, topology, segmentation, classifier
