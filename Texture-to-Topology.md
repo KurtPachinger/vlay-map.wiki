@@ -30,23 +30,23 @@ vlay((vlay))
 ```
 ## Properties
 ### `mat`
-* `MAX`
-* `box`
-* `emit`
-* `img`
-* `map`
-* `neg`
-* `pos`
-* `xyz`
+* `MAX` -- maximum texture dimension
+* `box` -- BoxGeometry for cubemap
+* `emit` -- PointsMaterial for `med` surfaces
+* `img` -- Material for cubemap face
+* `map` -- Material for cubemap
+* `neg` -- Material for negative geometry
+* `pos` -- Material for positive geometry
+* `xyz` -- Array to lookup cubemap transforms
 ### `v`
-* `LOD`
-* `R`
-* `csg`
-* `emit`
-* `opt`
-* `out`
-* `state`
-* `uid`
+* `LOD` -- relative unit, from display or geometry
+* `R` -- relative unit, from radius
+* `csg` -- updated by r3f in useFrame
+* `emit` -- Points from `med`
+* `opt` -- used by `gcut` and `gui`
+* `out` -- Group of `csg` and `gcut` result
+* `state` -- react-three-fiber
+* `uid` -- seed result
 
 ## Methods
 ### `gcut` (opt)
