@@ -37,14 +37,14 @@ vlay((vlay))
 Raycast geometry's cubemap to accumulate `morph` defects, then output `segs`.
 * `opt.init` -- initialized Group will be `reset`, then replace materials and geometries
 * `opt.i` -- iterations of recursion
-* `opt.s` -- seed to `seedmap` for `matgen`
+* `opt.s` -- seed for `matgen`, to `seedmap`
 * `opt.uid` -- identifier for Group and seed
-* `opt.img` -- image array from `remap` for `matgen`
+* `opt.img` -- images for `matgen`, from `remap`
 
 ### `init` (state)
 Initialized with r3f reference and formats ux such as `gui` and `minimap`.
 ### `matgen` (opt): Array
-Creates a Material from `opt.img` when provided by `remap`, or from `seedmap`.
+Creates a Material from `opt.img` Array, or from `opt.s` via [`seedmap`](https://github.com/KurtPachinger/seedmap/).
 ### `morph` (opt): Geometry
 Raycast cubemap PYR from geometry center and face normal. RGBa sets vertex color and elevation scale (med/pos/neg) via accumulate transforms.
 
