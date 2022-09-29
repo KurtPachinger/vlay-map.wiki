@@ -79,6 +79,7 @@ Classify features and set attributes of Geometry (or Points):
 * [Comparison of spherical cube map projections](https://core.ac.uk/download/pdf/228552506.pdf)
 * [Cubemaps](https://learnopengl.com/Advanced-OpenGL/Cubemaps)
 * [Displacement mapping tesselation](https://arm-software.github.io/opengl-es-sdk-for-android/tessellation.html)
+* [ThreeJS Node Material](https://threejs.org/examples/webgl_nodes_playground.html)
 * [Geometry Nodes Volume Cube by LateAsUsual for Blender](https://twitter.com/lateasusual_/status/1537792086719795201)
 ### Tools
 * ThreeJS: raycast, BufferGeometryUtils, MergeVertices, ConvexGeometry
